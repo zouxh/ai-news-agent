@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# 运行产物
+data/raw/
+data/reports/
+data/state/
+
+# ruff
+.ruff_cache/
